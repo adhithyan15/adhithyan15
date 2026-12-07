@@ -8,4 +8,4 @@ I build software with AI agents, along with the machinery that keeps them honest
 - **Developer infrastructure and performance.** A Go build orchestrator over a graph of 6,000+ packages, and Kiln, its content-addressed, sandboxed successor.
 - **Correctness and supply chain.** A cross-backend execution matrix, the Warrant evidence pipeline, a small proof checker for Lean 4's type theory, capability manifests in every package, and kernel-enforced sandboxes.
 
-[Live labs](https://adhithyan15.github.io/coding-adventures/) · [Blog](https://adhithyan15.github.io/coding-adventures/blog/) · [Source](https://github.com/adhithyan15/coding-adventures)
+[Live labs](https://adhithyan15.github.io/coding-adventures/) · [Products](https://adhithyan15.github.io/coding-adventures/products/) · [How it's built](https://adhithyan15.github.io/coding-adventures/factory/) · [Blog](https://adhithyan15.github.io/coding-adventures/blog/) · [Source](https://github.com/adhithyan15/coding-adventures)
